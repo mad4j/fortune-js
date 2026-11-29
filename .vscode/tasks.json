@@ -1,0 +1,21 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Pulisci citazioni",
+            "type": "shell",
+            "command": "python clean_quotes.py",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Controlla citazioni (dry-run)",
+            "type": "shell",
+            "command": "python clean_quotes.py --dry-run",
+            "problemMatcher": []
+        }
+    ]
+}
